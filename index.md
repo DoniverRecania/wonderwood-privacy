@@ -1,6 +1,7 @@
 # Wonderwood Adventures: Privacy Policy
 
 **Developers:** Doniver D. Recania, Yuri Mikhael A. Sante, Lance Godwin H. Dilay, Renz Nicholai A. Orense
+
 **Last updated:** December 4, 2026
 
 Wonderwood Adventures is an offline learning game for children. It has no accounts, advertisements, analytics, or tracking SDKs, and the app does not request the Android INTERNET permission. The game does not collect or send personal data.
